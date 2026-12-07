@@ -9,25 +9,25 @@
     "equity_partial": true
   },
   "leverage": {
-    "gross_notional": 1754869,
-    "net_notional": 1754869,
-    "nlr_gross": 2.1014,
-    "nlr_net": 2.1014,
+    "gross_notional": 1693719,
+    "net_notional": 1693719,
+    "nlr_gross": 2.0282,
+    "nlr_net": 2.0282,
     "verdict": "WATCH"
   },
   "stress": [
     {
       "shock": -0.1,
-      "dpnl_total": -139226,
-      "dpnl_pct_equity": -0.1667,
-      "futures_equity_after": 713227,
+      "dpnl_total": -133111,
+      "dpnl_pct_equity": -0.1594,
+      "futures_equity_after": 718232,
       "verdict": "SAFE"
     },
     {
       "shock": -0.2,
-      "dpnl_total": -278452,
-      "dpnl_pct_equity": -0.3334,
-      "futures_equity_after": 591371,
+      "dpnl_total": -266222,
+      "dpnl_pct_equity": -0.3188,
+      "futures_equity_after": 601381,
       "verdict": "SAFE"
     }
   ],
@@ -37,11 +37,11 @@
       "name": "南亞科期",
       "asset_type": "futures",
       "kind": "standard",
-      "signed_notional": 717000,
-      "price": 358.5,
+      "signed_notional": 668000,
+      "price": 334.0,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -143400
+      "dpnl_at_-20pct": -133600
     },
     {
       "symbol": "TXF",
@@ -58,29 +58,29 @@
       "symbol": "3711",
       "name": "日月光投控",
       "asset_type": "spot",
-      "signed_notional": 173700,
-      "price": 579.0,
+      "signed_notional": 162600,
+      "price": 542.0,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -34740
+      "dpnl_at_-20pct": -32520
     },
     {
       "symbol": "3034",
       "name": "小聯發科",
       "asset_type": "futures",
       "kind": "mini",
-      "signed_notional": 44900,
-      "price": 449.0,
+      "signed_notional": 43850,
+      "price": 438.5,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -8980
+      "dpnl_at_-20pct": -8770
     },
     {
       "symbol": "6510",
       "name": "精測",
       "asset_type": "spot",
       "signed_notional": 0,
-      "price": 2635.0,
+      "price": 2375.0,
       "beta": 1.0,
       "beta_source": "member_default",
       "dpnl_at_-20pct": 0
