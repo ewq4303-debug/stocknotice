@@ -9,25 +9,25 @@
     "equity_partial": true
   },
   "leverage": {
-    "gross_notional": 1512541,
-    "net_notional": 1512541,
-    "nlr_gross": 1.8112,
-    "nlr_net": 1.8112,
+    "gross_notional": 1603895,
+    "net_notional": 1603895,
+    "nlr_gross": 1.9206,
+    "nlr_net": 1.9206,
     "verdict": "OK"
   },
   "stress": [
     {
       "shock": -0.1,
-      "dpnl_total": -120459,
-      "dpnl_pct_equity": -0.1442,
-      "futures_equity_after": 729384,
+      "dpnl_total": -127878,
+      "dpnl_pct_equity": -0.1531,
+      "futures_equity_after": 723225,
       "verdict": "SAFE"
     },
     {
       "shock": -0.2,
-      "dpnl_total": -240918,
-      "dpnl_pct_equity": -0.2885,
-      "futures_equity_after": 623685,
+      "dpnl_total": -255755,
+      "dpnl_pct_equity": -0.3063,
+      "futures_equity_after": 611368,
       "verdict": "SAFE"
     }
   ],
@@ -37,50 +37,50 @@
       "name": "南亞科期",
       "asset_type": "futures",
       "kind": "standard",
-      "signed_notional": 600000,
-      "price": 300.0,
+      "signed_notional": 635000,
+      "price": 317.5,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -120000
+      "dpnl_at_-20pct": -127000
     },
     {
       "symbol": "TXF",
       "name": "微台",
       "asset_type": "futures",
       "kind": "micro_index",
-      "signed_notional": 722041,
-      "price": 36102.05859375,
-      "beta": 0.5735,
+      "signed_notional": 765345,
+      "price": 38267.23046875,
+      "beta": 0.5752,
       "beta_source": "rolling_60d",
-      "dpnl_at_-20pct": -82818
+      "dpnl_at_-20pct": -88045
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
       "asset_type": "spot",
-      "signed_notional": 147600,
-      "price": 492.0,
+      "signed_notional": 160200,
+      "price": 534.0,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -29520
+      "dpnl_at_-20pct": -32040
     },
     {
       "symbol": "3034",
       "name": "小聯發科",
       "asset_type": "futures",
       "kind": "mini",
-      "signed_notional": 42900,
-      "price": 429.0,
+      "signed_notional": 43350,
+      "price": 433.5,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -8580
+      "dpnl_at_-20pct": -8670
     },
     {
       "symbol": "6510",
       "name": "精測",
       "asset_type": "spot",
       "signed_notional": 0,
-      "price": 2110.0,
+      "price": 2180.0,
       "beta": 1.0,
       "beta_source": "member_default",
       "dpnl_at_-20pct": 0
