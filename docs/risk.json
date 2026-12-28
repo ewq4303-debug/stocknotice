@@ -9,25 +9,25 @@
     "equity_partial": true
   },
   "leverage": {
-    "gross_notional": 1496900,
-    "net_notional": 1496900,
-    "nlr_gross": 1.7925,
-    "nlr_net": 1.7925,
+    "gross_notional": 1493500,
+    "net_notional": 1493500,
+    "nlr_gross": 1.7884,
+    "nlr_net": 1.7884,
     "verdict": "OK"
   },
   "stress": [
     {
       "shock": -0.1,
-      "dpnl_total": -117759,
-      "dpnl_pct_equity": -0.141,
-      "futures_equity_after": 732564,
+      "dpnl_total": -117419,
+      "dpnl_pct_equity": -0.1406,
+      "futures_equity_after": 732604,
       "verdict": "SAFE"
     },
     {
       "shock": -0.2,
-      "dpnl_total": -235518,
-      "dpnl_pct_equity": -0.282,
-      "futures_equity_after": 630045,
+      "dpnl_total": -234838,
+      "dpnl_pct_equity": -0.2812,
+      "futures_equity_after": 630125,
       "verdict": "SAFE"
     }
   ],
@@ -58,22 +58,22 @@
       "symbol": "3711",
       "name": "日月光投控",
       "asset_type": "spot",
-      "signed_notional": 152400,
-      "price": 508.0,
+      "signed_notional": 149400,
+      "price": 498.0,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -30480
+      "dpnl_at_-20pct": -29880
     },
     {
       "symbol": "3034",
       "name": "小聯發科",
       "asset_type": "futures",
       "kind": "mini",
-      "signed_notional": 43700,
-      "price": 437.0,
+      "signed_notional": 43300,
+      "price": 433.0,
       "beta": 1.0,
       "beta_source": "member_default",
-      "dpnl_at_-20pct": -8740
+      "dpnl_at_-20pct": -8660
     },
     {
       "symbol": "6510",
